@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Dashboard</title>
+
+<link rel="stylesheet" href="students.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<div class="mobile-logo-bar">
+    <a href="student-dashboard.html" class="logo">
+        <img src="Stackly-logo-Blue.webp" alt="Logo">
+    </a>
+</div>
+
+<!-- MOBILE BOTTOM NAV -->
+<ul class="bottom-nav">
+    <li><a href="student-dashboard.html"><i class="fa-solid fa-house"></i></a></li>
+    <li><a href="mycourse.html"><i class="fa-solid fa-book-open"></i></a></li>
+    <li><a href="assignment.html"><i class="fa-solid fa-file-lines"></i></a></li>
+    <li><a href="certifications.html"><i class="fa-solid fa-award"></i></a></li>
+    <li><a href="progress.html"><i class="fa-solid fa-chart-line"></i></a></li>
+    <li><a href="index.html"><i class="fa-solid fa-right-from-bracket"></i></a></li>
+</ul>
+
+<div class="sidebar">
+
+    <a href="student-dashboard.html" class="logo">
+        <img src="Stackly-logo-Blue.webp" alt="Logo">
+    </a>
+
+    <ul class="menu">
+
+        <li>
+            <a href="student-dashboard.html">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="mycourse.html">
+                <i class="fa-solid fa-book-open"></i>
+                My Courses
+            </a>
+        </li>
+
+        <li>
+            <a href="assignment.html">
+                <i class="fa-solid fa-file-lines"></i>
+                Assignments
+            </a>
+        </li>
+
+        <li>
+            <a href="certifications.html">
+                <i class="fa-solid fa-award"></i>
+                Certificates
+            </a>
+        </li>
+
+        <li>
+            <a href="progress.html">
+                <i class="fa-solid fa-chart-line"></i>
+                Progress
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html" class="logout">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+
+<!-- MAIN CONTENT -->
+
+<div class="main">
+
+    <!-- TOPBAR -->
+
+    <div class="topbar">
+
+        <h2>Student Dashboard</h2>
+
+        <div class="user-info">
+            <i class="fa-solid fa-envelope"></i>
+            <span id="userEmail">student@gmail.com</span>
+        </div>
+
+    </div>
+
+    <!-- ================= MY COURSES SECTION ================= -->
+<div class="course-page">
+
+    <!-- PAGE TITLE -->
+    <div class="course-header">
+        <h3>My Courses</h3>
+        <p>Continue learning your enrolled courses</p>
+    </div>
+
+    <!-- FILTER BAR -->
+    <div class="course-filters">
+        <button class="filter-btn active">All</button>
+        <button class="filter-btn">Web Dev</button>
+        <button class="filter-btn">Design</button>
+        <button class="filter-btn">Marketing</button>
+    </div>
+
+    <!-- COURSE GRID -->
+    <div class="course-list">
+
+        <!-- COURSE CARD -->
+        <div class="course-box">
+            <img src="web.webp" alt="">
+            <div class="course-info">
+                <h4>Advanced Web Development</h4>
+                <p>Learn HTML, CSS, JS & React</p>
+
+                <div class="course-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 80%;"></div>
+                    </div>
+                    <span>80% Complete</span>
+                </div>
+
+                <a href="404.html"><button class="course-btn">Continue</button></a>
+            </div>
+        </div>
+
+        <!-- COURSE CARD -->
+        <div class="course-box">
+            <img src="UI-UX.webp" alt="">
+            <div class="course-info">
+                <h4>UI / UX Design Mastery</h4>
+                <p>Wireframes, Figma, Prototyping</p>
+
+                <div class="course-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 65%;"></div>
+                    </div>
+                    <span>65% Complete</span>
+                </div>
+
+                <a href="404.html"><button class="course-btn">Continue</button></a>
+            </div>
+        </div>
+
+        <!-- COURSE CARD -->
+        <div class="course-box">
+            <img src="digital-marketing.webp" alt="">
+            <div class="course-info">
+                <h4>Digital Marketing Pro</h4>
+                <p>SEO, Ads, Social Media</p>
+
+                <div class="course-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 50%;"></div>
+                    </div>
+                    <span>50% Complete</span>
+                </div>
+
+                <a href="404.html"><button class="course-btn">Continue</button></a>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+
+</div>
+
+<script src="students.js"></script>
+
+</body>
+</html>

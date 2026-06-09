@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet" href="admin.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+    <a href="admin.html" class="logo">
+        <img src="Stackly-logo-Blue.webp" alt="Logo">
+    </a>
+
+    <ul class="menu">
+
+        <li>
+            <a href="admin.html">
+                <i class="fa-solid fa-gauge"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="admin-courses.html">
+                <i class="fa-solid fa-book"></i>
+                Courses
+            </a>
+        </li>
+
+        <li>
+            <a href="student.html">
+                <i class="fa-solid fa-user"></i>
+                Students
+            </a>
+        </li>
+
+        <li>
+            <a href="report.html">
+                <i class="fa-solid fa-chart-line"></i>
+                Reports
+            </a>
+        </li>
+
+        <li>
+            <a href="settings.html">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html" class="logout">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+    <!-- TOPBAR -->
+    <div class="topbar">
+
+        <h2>Admin Dashboard</h2>
+
+        <div class="user-info">
+            <i class="fa-solid fa-envelope"></i>
+            <span id="userEmail">admin@gmail.com</span>
+        </div>
+
+    </div>
+
+    <!-- STATS -->
+    <div class="content">
+
+        <div class="card">
+            <h3>Total Students</h3>
+            <p>1200</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Courses</h3>
+            <p>85</p>
+        </div>
+
+        <div class="card">
+            <h3>Active Users</h3>
+            <p>540</p>
+        </div>
+
+        <div class="card">
+            <h3>Revenue</h3>
+            <p>$12,000</p>
+        </div>
+
+    </div>
+
+    <!-- RECENT COURSES -->
+    <div class="dashboard-section">
+
+        <div class="section-header">
+            <h3>Recent Courses</h3>
+            <a href="404.html">View All</a>
+        </div>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+                <img src="web.webp" alt="">
+                <h4>Web Development</h4>
+                <p>250 Students Enrolled</p>
+            </div>
+
+            <div class="course-card">
+                <img src="UI-UX.webp" alt="">
+                <h4>UI / UX Design</h4>
+                <p>180 Students Enrolled</p>
+            </div>
+
+            <div class="course-card">
+                <img src="digital-marketing.webp" alt="">
+                <h4>Digital Marketing</h4>
+                <p>140 Students Enrolled</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- RECENT STUDENTS -->
+    <div class="dashboard-section">
+
+        <div class="section-header">
+            <h3>Recent Students</h3>
+        </div>
+
+        <div class="student-list">
+
+            <div class="student-item">
+                <img src="Testi-1.webp" alt="">
+                <div>
+                    <h4>John Smith</h4>
+                    <p>Frontend Development</p>
+                </div>
+            </div>
+
+            <div class="student-item">
+                <img src="Testi-4.webp" alt="">
+                <div>
+                    <h4>Emma Watson</h4>
+                    <p>Graphic Design</p>
+                </div>
+            </div>
+
+            <div class="student-item">
+                <img src="Team-1.webp" alt="">
+                <div>
+                    <h4>Michael Lee</h4>
+                    <p>Digital Marketing</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ANNOUNCEMENTS -->
+    <div class="dashboard-section">
+
+        <div class="section-header">
+            <h3>Announcements</h3>
+        </div>
+
+        <div class="announcement-box">
+
+            <div class="announcement">
+                <i class="fa-solid fa-bullhorn"></i>
+                <p>New AI Course Released This Week.</p>
+            </div>
+
+            <div class="announcement">
+                <i class="fa-solid fa-calendar"></i>
+                <p>Monthly Webinar Scheduled On 25th June.</p>
+            </div>
+
+            <div class="announcement">
+                <i class="fa-solid fa-award"></i>
+                <p>Top Students Certificates Published.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- PERFORMANCE -->
+    <div class="dashboard-section">
+
+        <div class="section-header">
+            <h3>Platform Performance</h3>
+        </div>
+
+        <div class="progress-card">
+
+            <div class="progress-item">
+                <span>Course Completion</span>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width:85%"></div>
+                </div>
+            </div>
+
+            <div class="progress-item">
+                <span>Student Satisfaction</span>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width:92%"></div>
+                </div>
+            </div>
+
+            <div class="progress-item">
+                <span>Platform Growth</span>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width:78%"></div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

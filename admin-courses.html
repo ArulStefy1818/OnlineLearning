@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet" href="admin.css">
+<link rel="stylesheet" href="admin-courses.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+    <a href="admin.html" class="logo">
+        <img src="Stackly-logo-Blue.webp" alt="Logo">
+    </a>
+
+    <ul class="menu">
+
+        <li>
+            <a href="admin.html">
+                <i class="fa-solid fa-gauge"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="admin-courses.html">
+                <i class="fa-solid fa-book"></i>
+                Courses
+            </a>
+        </li>
+
+        <li>
+            <a href="student.html">
+                <i class="fa-solid fa-user"></i>
+                Students
+            </a>
+        </li>
+
+        <li>
+            <a href="report.html">
+                <i class="fa-solid fa-chart-line"></i>
+                Reports
+            </a>
+        </li>
+
+        <li>
+            <a href="settings.html">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html" class="logout">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+<!-- MAIN CONTENT -->
+<div class="main">
+
+    <!-- TOPBAR -->
+    <div class="topbar">
+
+        <h2>Courses</h2>
+
+        <div class="user-info">
+            <i class="fa-solid fa-envelope"></i>
+            <span id="userEmail">admin@gmail.com</span>
+        </div>
+
+    </div>
+
+<!-- COURSE STATS -->
+
+<div class="content">
+
+    <div class="card">
+        <h3>Total Courses</h3>
+        <p>85</p>
+    </div>
+
+    <div class="card">
+        <h3>Published</h3>
+        <p>72</p>
+    </div>
+
+    <div class="card">
+        <h3>Draft Courses</h3>
+        <p>13</p>
+    </div>
+
+    <div class="card">
+        <h3>Enrollments</h3>
+        <p>4,850</p>
+    </div>
+
+</div>
+
+<!-- COURSE MANAGEMENT -->
+
+<div class="dashboard-section">
+
+    <div class="section-header">
+        <h3>Course Management</h3>
+        <a href="404.html">+ Add New Course</a>
+    </div>
+
+    <div class="course-grid">
+
+        <div class="course-card">
+            <img src="web.webp" alt="">
+            <h4>Web Development</h4>
+            <p>250 Students Enrolled</p>
+
+            <div class="course-actions">
+
+    <button class="edit-btn">
+        <i class="fa-solid fa-pen"></i>
+        Edit
+    </button>
+
+    <button class="view-btn">
+        <i class="fa-solid fa-eye"></i>
+        View
+    </button>
+
+</div>
+        </div>
+
+        <div class="course-card">
+            <img src="UI-UX.webp" alt="">
+            <h4>UI / UX Design</h4>
+            <p>180 Students Enrolled</p>
+
+            <div class="course-actions">
+
+    <button class="edit-btn">
+        <i class="fa-solid fa-pen"></i>
+        Edit
+    </button>
+
+    <button class="view-btn">
+        <i class="fa-solid fa-eye"></i>
+        View
+    </button>
+
+</div>
+        </div>
+
+        <div class="course-card">
+            <img src="digital-marketing.webp" alt="">
+            <h4>Digital Marketing</h4>
+            <p>140 Students Enrolled</p>
+
+            <div class="course-actions">
+
+    <button class="edit-btn">
+        <i class="fa-solid fa-pen"></i>
+        Edit
+    </button>
+
+    <button class="view-btn">
+        <i class="fa-solid fa-eye"></i>
+        View
+    </button>
+
+</div>
+        </div>
+
+        <div class="course-card">
+            <img src="programming.webp" alt="">
+            <h4>Python Programming</h4>
+            <p>320 Students Enrolled</p>
+
+            <div class="course-actions">
+
+    <button class="edit-btn">
+        <i class="fa-solid fa-pen"></i>
+        Edit
+    </button>
+
+    <button class="view-btn">
+        <i class="fa-solid fa-eye"></i>
+        View
+    </button>
+
+</div>
+        </div>
+
+        <div class="course-card">
+            <img src="data analysis.webp" alt="">
+            <h4>Data Science</h4>
+            <p>210 Students Enrolled</p>
+
+            <div class="course-actions">
+
+    <button class="edit-btn">
+        <i class="fa-solid fa-pen"></i>
+        Edit
+    </button>
+
+    <button class="view-btn">
+        <i class="fa-solid fa-eye"></i>
+        View
+    </button>
+
+</div>
+        </div>
+
+        <div class="course-card">
+            <img src="ai.webp" alt="">
+            <h4>Artificial Intelligence</h4>
+            <p>390 Students Enrolled</p>
+
+            <div class="course-actions">
+
+    <button class="edit-btn">
+        <i class="fa-solid fa-pen"></i>
+        Edit
+    </button>
+
+    <button class="view-btn">
+        <i class="fa-solid fa-eye"></i>
+        View
+    </button>
+
+</div>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- RECENT COURSE ACTIVITY -->
+
+<div class="dashboard-section">
+
+    <div class="section-header">
+        <h3>Recent Course Activity</h3>
+    </div>
+
+    <div class="student-list">
+
+        <div class="student-item">
+            <i class="fa-solid fa-circle-plus"></i>
+            <div>
+                <h4>New Course Added</h4>
+                <p>Artificial Intelligence Course Published</p>
+            </div>
+        </div>
+
+        <div class="student-item">
+            <i class="fa-solid fa-pen"></i>
+            <div>
+                <h4>Course Updated</h4>
+                <p>Web Development Course Updated</p>
+            </div>
+        </div>
+
+        <div class="student-item">
+            <i class="fa-solid fa-users"></i>
+            <div>
+                <h4>New Enrollments</h4>
+                <p>120 New Students Joined This Week</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- COURSE PERFORMANCE -->
+
+<div class="dashboard-section">
+
+    <div class="section-header">
+        <h3>Course Performance</h3>
+    </div>
+
+    <div class="progress-card">
+
+        <div class="progress-item">
+            <span>Web Development</span>
+            <div class="progress-bar">
+                <div class="progress-fill" style="width:95%"></div>
+            </div>
+        </div>
+
+        <div class="progress-item">
+            <span>UI / UX Design</span>
+            <div class="progress-bar">
+                <div class="progress-fill" style="width:88%"></div>
+            </div>
+        </div>
+
+        <div class="progress-item">
+            <span>Artificial Intelligence</span>
+            <div class="progress-bar">
+                <div class="progress-fill" style="width:92%"></div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+
+</div>
+
+
+<script src="admin.js"></script>
+
+</body>
+</html>

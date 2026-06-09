@@ -1,0 +1,1633 @@
+/* =========================
+RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    overflow-x:hidden;
+}
+
+/* =========================
+SIDEBAR
+========================= */
+
+.sidebar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:260px;
+    height:100vh;
+    background:#111;
+    padding:20px;
+    z-index:1000;
+}
+
+.logo{
+    display:block;
+    margin-bottom:30px;
+}
+
+.logo img{
+    width:160px;
+    filter:brightness(0) invert(1);
+    transition:.3s;
+    filter:
+brightness(0)
+saturate(100%)
+invert(58%)
+sepia(94%)
+saturate(1457%)
+hue-rotate(359deg)
+brightness(102%)
+contrast(102%);
+}
+
+.logo img:hover{
+    transform:scale(1.05);
+}
+
+.menu{
+    list-style:none;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.menu li a{
+    text-decoration:none;
+    color:#ddd;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:14px 15px;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.menu li a i{
+    color:#ff8800;
+}
+
+.menu li a:hover{
+    background:#ff8800;
+    color:#fff;
+}
+
+.menu li a:hover i{
+    color:#fff;
+}
+
+.logout{
+    margin-top:auto;
+}
+
+/* =========================
+MAIN
+========================= */
+
+.main{
+    margin-left:260px;
+    padding:25px;
+    width:calc(100% - 260px);
+}
+
+/* =========================
+TOPBAR
+========================= */
+
+.topbar{
+    background:#fff;
+    padding:18px 20px;
+    border-radius:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    margin-bottom:25px;
+}
+
+.topbar h2{
+    color:#111;
+}
+
+.user-info{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:#666;
+}
+
+.user-info i{
+    color:#ff8800;
+}
+
+/* =========================
+STATS CARDS
+========================= */
+
+.content{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.card{
+    background:#fff;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    transition:all .4s ease;
+    position:relative;
+    overflow:hidden;
+    cursor:pointer;
+}
+
+/* Top Gradient Line */
+.card::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:0;
+    height:4px;
+    background:linear-gradient(90deg,#ff8800,#ffb347);
+    transition:.4s;
+}
+
+/* Hover Effect */
+.card:hover{
+    transform:translateY(-10px) scale(1.02);
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+.card:hover::before{
+    width:100%;
+}
+
+.card h3{
+    color:#666;
+    margin-bottom:10px;
+    transition:.3s;
+}
+
+.card p{
+    font-size:30px;
+    font-weight:bold;
+    color:#111;
+    transition:.3s;
+}
+
+/* Text Animation */
+.card:hover h3{
+    color:#ff8800;
+}
+
+.card:hover p{
+    transform:scale(1.08);
+    color:#ff8800;
+}
+
+/* Entry Animation */
+.card{
+    animation:fadeUp .8s ease forwards;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+/* =========================
+SECTIONS
+========================= */
+
+.dashboard-section{
+    background:#fff;
+    margin-top:25px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.section-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.section-header h3{
+    color:#111;
+}
+
+.section-header a{
+    color:#ff8800;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* =========================
+COURSES
+========================= */
+
+.course-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.course-card{
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.course-card:hover{
+    transform:translateY(-8px);
+}
+
+.course-card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.course-card h4{
+    padding:15px 15px 5px;
+}
+
+.course-card p{
+    padding:0 15px 15px;
+    color:#666;
+}
+
+/* =========================
+STUDENTS
+========================= */
+
+.student-list{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.student-item{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    background:#fafafa;
+    padding:15px;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.student-item:hover{
+    background:#fff3e6;
+}
+
+.student-item img{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.student-item p{
+    color:#666;
+    font-size:14px;
+}
+
+/* =========================
+ANNOUNCEMENTS
+========================= */
+
+.announcement-box{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.announcement{
+    background:#fff3e6;
+    padding:15px;
+    border-radius:12px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.announcement i{
+    color:#ff8800;
+    font-size:22px;
+}
+
+/* =========================
+PROGRESS
+========================= */
+
+.progress-card{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.progress-item span{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+.progress-bar{
+    width:100%;
+    height:10px;
+    background:#e5e5e5;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.progress-fill{
+    height:100%;
+    background:#ff8800;
+    border-radius:20px;
+}
+
+/* =========================
+ANIMATIONS
+========================= */
+
+.card,
+.course-card,
+.dashboard-section{
+    animation:fadeUp .7s ease;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(25px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* =========================
+TABLET
+========================= */
+
+@media(max-width:992px){
+
+    .sidebar{
+        width:220px;
+    }
+
+    .main{
+        margin-left:220px;
+        width:calc(100% - 220px);
+    }
+
+    .content{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .course-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+/* =========================
+MOBILE
+========================= */
+
+@media(max-width:768px){
+
+    .sidebar{
+        width:100%;
+        height:70px;
+        bottom:0;
+        top:auto;
+        padding:0;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+    }
+
+    .logo{
+        position:fixed;
+        top:0;
+        left:0;
+        width:100%;
+        height:60px;
+        background:#111;
+        display:flex;
+        align-items:center;
+        padding-left:15px;
+        margin:0;
+        z-index:1001;
+    }
+
+    .logo img{
+        width:120px;
+    }
+
+    .menu{
+        width:100%;
+        flex-direction:row;
+        justify-content:space-around;
+        align-items:center;
+        gap:0;
+    }
+
+    .menu li a{
+        font-size:0;
+        padding:0;
+        justify-content:center;
+    }
+
+    .menu li a i{
+        font-size:20px;
+    }
+
+    .main{
+        margin-left:0;
+        width:100%;
+        padding:80px 15px 90px;
+    }
+
+    .topbar{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:10px;
+    }
+
+    .content{
+        grid-template-columns:1fr;
+    }
+
+    .course-grid{
+        grid-template-columns:1fr;
+    }
+
+    .section-header{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:10px;
+    }
+
+    .student-item{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .announcement{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+
+/* ===================================
+OVERVIEW SECTION
+=================================== */
+
+.overview-wrapper{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    margin-top:25px;
+}
+
+.overview-box{
+    background:#fff;
+    padding:25px;
+    border-radius:16px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    transition:.4s;
+    animation:fadeUp .8s ease;
+    cursor:pointer;
+}
+
+.overview-box:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+.overview-box i{
+    font-size:35px;
+    color:#ff8800;
+    margin-bottom:15px;
+    transition:.4s;
+}
+
+.overview-box:hover i{
+    transform:scale(1.15) rotate(8deg);
+}
+
+.overview-box h3{
+    font-size:30px;
+    color:#111;
+    margin-bottom:8px;
+}
+
+.overview-box p{
+    color:#666;
+    font-size:15px;
+}
+
+/* ===================================
+FEATURED COURSE
+=================================== */
+
+.featured-course-area{
+    margin-top:30px;
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    animation:fadeUp .8s ease;
+}
+
+.featured-image{
+    overflow:hidden;
+}
+
+.featured-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.6s;
+}
+
+.featured-course-area:hover .featured-image img{
+    transform:scale(1.08);
+}
+
+.featured-content{
+    padding:40px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.course-tag{
+    display:inline-block;
+    width:max-content;
+    padding:8px 15px;
+    border-radius:30px;
+    background:#fff3e6;
+    color:#ff8800;
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+.featured-content h2{
+    font-size:34px;
+    color:#111;
+    margin-bottom:15px;
+}
+
+.featured-content p{
+    color:#666;
+    line-height:1.7;
+    margin-bottom:25px;
+}
+
+.explore-btn{
+    display:inline-block;
+    width:max-content;
+    padding:14px 28px;
+    background:#ff8800;
+    color:#fff;
+    text-decoration:none;
+    border-radius:10px;
+    transition:.4s;
+}
+
+.explore-btn:hover{
+    background:#111;
+    transform:translateY(-4px);
+}
+
+/* ===================================
+ACTIVITY SECTION
+=================================== */
+
+.activity-section{
+    margin-top:30px;
+    background:#fff;
+    padding:25px;
+    border-radius:16px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    animation:fadeUp .8s ease;
+}
+
+.activity-section h3{
+    margin-bottom:20px;
+    color:#111;
+}
+
+.activity-row{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:15px;
+    border-radius:12px;
+    margin-bottom:12px;
+    background:#f8f9fb;
+    transition:.4s;
+}
+
+.activity-row:hover{
+    transform:translateX(8px);
+    background:#fff3e6;
+}
+
+.activity-row i{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    background:#ff8800;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:18px;
+}
+
+.activity-row h4{
+    color:#111;
+    margin-bottom:4px;
+}
+
+.activity-row p{
+    color:#666;
+    font-size:14px;
+}
+
+/* ===================================
+QUICK ACTIONS
+=================================== */
+
+.quick-action-panel{
+    margin-top:30px;
+    background:#fff;
+    padding:25px;
+    border-radius:16px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    animation:fadeUp .8s ease;
+}
+
+.quick-action-panel h3{
+    margin-bottom:20px;
+}
+
+.action-buttons{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+}
+
+.action-buttons a{
+    text-decoration:none;
+    background:#111;
+    color:#fff;
+    padding:18px;
+    border-radius:12px;
+    text-align:center;
+    transition:.4s;
+}
+
+.action-buttons a i{
+    display:block;
+    font-size:22px;
+    margin-bottom:10px;
+}
+
+.action-buttons a:hover{
+    background:#ff8800;
+    transform:translateY(-6px);
+}
+
+/* ===================================
+ENROLLMENT TABLE
+=================================== */
+
+.enrollment-panel{
+    margin-top:30px;
+    margin-bottom:30px;
+    background:#fff;
+    padding:25px;
+    border-radius:16px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    overflow-x:auto;
+    animation:fadeUp .8s ease;
+}
+
+.enrollment-panel h3{
+    margin-bottom:20px;
+}
+
+.enrollment-panel table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.enrollment-panel th{
+    background:#111;
+    color:#fff;
+    padding:15px;
+    text-align:left;
+}
+
+.enrollment-panel td{
+    padding:15px;
+    border-bottom:1px solid #eee;
+}
+
+.enrollment-panel tr{
+    transition:.3s;
+}
+
+.enrollment-panel tr:hover{
+    background:#fff3e6;
+}
+
+/* ===================================
+ANIMATIONS
+=================================== */
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* ===================================
+TABLET
+=================================== */
+
+@media(max-width:992px){
+
+    .overview-wrapper{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .featured-course-area{
+        grid-template-columns:1fr;
+    }
+
+    .featured-image img{
+        height:300px;
+    }
+
+    .action-buttons{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+/* ===================================
+MOBILE
+=================================== */
+
+@media(max-width:768px){
+
+    .overview-wrapper{
+        grid-template-columns:1fr;
+    }
+
+    .featured-content{
+        padding:25px;
+    }
+
+    .featured-content h2{
+        font-size:26px;
+    }
+
+    .activity-row{
+        padding:12px;
+    }
+
+    .activity-row i{
+        width:45px;
+        height:45px;
+    }
+
+    .action-buttons{
+        grid-template-columns:1fr;
+    }
+
+    .enrollment-panel{
+        padding:15px;
+    }
+
+    .enrollment-panel table{
+        min-width:500px;
+    }
+
+}
+
+/* ===================================
+SMALL MOBILE
+=================================== */
+
+@media(max-width:480px){
+
+    .overview-box{
+        padding:20px;
+    }
+
+    .overview-box h3{
+        font-size:24px;
+    }
+
+    .featured-content h2{
+        font-size:22px;
+    }
+
+    .featured-content p{
+        font-size:14px;
+    }
+
+    .activity-row h4{
+        font-size:15px;
+    }
+
+    .activity-row p{
+        font-size:13px;
+    }
+
+    .action-buttons a{
+        padding:15px;
+        font-size:14px;
+    }
+
+}
+
+/* ====================================
+ANALYTICS ZONE
+==================================== */
+
+.analytics-zone{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    margin-top:25px;
+}
+
+.metric-box{
+    background:#fff;
+    padding:25px;
+    border-radius:16px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    transition:.4s;
+    animation:fadeUp .8s ease;
+    cursor:pointer;
+}
+
+.metric-box:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+.metric-box i{
+    font-size:35px;
+    color:#ff8800;
+    margin-bottom:15px;
+    transition:.4s;
+}
+
+.metric-box:hover i{
+    transform:rotate(12deg) scale(1.15);
+}
+
+.metric-box h3{
+    font-size:30px;
+    color:#111;
+    margin-bottom:8px;
+}
+
+.metric-box span{
+    color:#666;
+    font-size:15px;
+}
+
+/* ====================================
+WELCOME PANEL
+==================================== */
+
+.welcome-panel{
+    margin-top:30px;
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    animation:fadeUp .8s ease;
+}
+
+.welcome-content{
+    padding:40px;
+}
+
+.welcome-content h2{
+    font-size:34px;
+    color:#111;
+    margin-bottom:15px;
+}
+
+.welcome-content p{
+    color:#666;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.welcome-content a{
+    display:inline-block;
+    padding:14px 28px;
+    background:#ff8800;
+    color:#fff;
+    text-decoration:none;
+    border-radius:10px;
+    transition:.4s;
+}
+
+.welcome-content a:hover{
+    background:#111;
+    transform:translateY(-4px);
+}
+
+.welcome-image{
+    overflow:hidden;
+}
+
+.welcome-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.6s;
+}
+
+.welcome-panel:hover .welcome-image img{
+    transform:scale(1.08);
+}
+
+/* ====================================
+TOP INSTRUCTORS
+==================================== */
+
+.team-hub{
+    margin-top:30px;
+}
+
+.hub-title h3{
+    color:#111;
+    margin-bottom:20px;
+}
+
+.mentor-cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.mentor-box{
+    background:#fff;
+    padding:25px;
+    text-align:center;
+    border-radius:16px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    transition:.4s;
+    animation:fadeUp .8s ease;
+}
+
+.mentor-box:hover{
+    transform:translateY(-8px);
+}
+
+.mentor-box img{
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:15px;
+    transition:.4s;
+}
+
+.mentor-box:hover img{
+    transform:scale(1.08);
+}
+
+.mentor-box h4{
+    color:#111;
+    margin-bottom:8px;
+}
+
+.mentor-box p{
+    color:#666;
+}
+
+/* ====================================
+NOTIFICATION CENTER
+==================================== */
+
+.notice-center{
+    margin-top:30px;
+    background:#fff;
+    padding:25px;
+    border-radius:16px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.notice-center h3{
+    margin-bottom:20px;
+}
+
+.notice-item{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:15px;
+    margin-bottom:12px;
+    border-radius:12px;
+    background:#f8f9fb;
+    transition:.3s;
+}
+
+.notice-item:hover{
+    background:#fff3e6;
+    transform:translateX(8px);
+}
+
+.notice-item i{
+    color:#ff8800;
+    font-size:20px;
+}
+
+/* ====================================
+FINANCE BOARD
+==================================== */
+
+.finance-board{
+    margin-top:30px;
+    background:#fff;
+    padding:25px;
+    border-radius:16px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    overflow-x:auto;
+}
+
+.finance-board h3{
+    margin-bottom:20px;
+}
+
+.finance-board table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.finance-board th{
+    background:#111;
+    color:#fff;
+    padding:15px;
+    text-align:left;
+}
+
+.finance-board td{
+    padding:15px;
+    border-bottom:1px solid #eee;
+}
+
+.finance-board tr{
+    transition:.3s;
+}
+
+.finance-board tr:hover{
+    background:#fff3e6;
+}
+
+/* ====================================
+EVENTS
+==================================== */
+
+.event-space{
+    margin-top:30px;
+    margin-bottom:30px;
+}
+
+.event-space h3{
+    margin-bottom:20px;
+}
+
+.event-card{
+    background:#fff;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    transition:.4s;
+    animation:fadeUp .8s ease;
+}
+
+.event-card:hover{
+    transform:translateY(-5px);
+    border-left:5px solid #ff8800;
+}
+
+.event-card h4{
+    color:#111;
+    margin-bottom:8px;
+}
+
+.event-card p{
+    color:#666;
+}
+
+/* ====================================
+ANIMATION
+==================================== */
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* ====================================
+TABLET
+==================================== */
+
+@media(max-width:992px){
+
+    .analytics-zone{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .welcome-panel{
+        grid-template-columns:1fr;
+    }
+
+    .welcome-image img{
+        height:320px;
+    }
+
+    .mentor-cards{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+/* ====================================
+MOBILE
+==================================== */
+
+@media(max-width:768px){
+
+    .analytics-zone{
+        grid-template-columns:1fr;
+    }
+
+    .welcome-content{
+        padding:25px;
+    }
+
+    .welcome-content h2{
+        font-size:26px;
+    }
+
+    .welcome-content p{
+        font-size:14px;
+    }
+
+    .welcome-image img{
+        height:250px;
+    }
+
+    .mentor-cards{
+        grid-template-columns:1fr;
+    }
+
+    .mentor-box{
+        padding:20px;
+    }
+
+    .notice-item{
+        padding:12px;
+    }
+
+    .finance-board{
+        padding:15px;
+    }
+
+    .finance-board table{
+        min-width:550px;
+    }
+
+    .event-card{
+        padding:18px;
+    }
+
+}
+
+/* ====================================
+SMALL MOBILE
+==================================== */
+
+@media(max-width:480px){
+
+    .metric-box{
+        padding:20px;
+    }
+
+    .metric-box h3{
+        font-size:24px;
+    }
+
+    .welcome-content h2{
+        font-size:22px;
+    }
+
+    .mentor-box img{
+        width:80px;
+        height:80px;
+    }
+
+    .mentor-box h4{
+        font-size:16px;
+    }
+
+    .event-card h4{
+        font-size:16px;
+    }
+
+    .event-card p{
+        font-size:13px;
+    }
+
+}
+
+/* ====================================
+SETTINGS PAGE
+==================================== */
+
+.settings-panel{
+    margin-top:20px;
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+    animation:fadeIn 0.8s ease;
+}
+
+/* TITLE */
+
+.settings-title{
+    background:#fff;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    animation:slideDown 0.8s ease;
+}
+
+.settings-title h3{
+    font-size:28px;
+    color:#111;
+    margin-bottom:10px;
+}
+
+.settings-title p{
+    color:#666;
+    font-size:15px;
+}
+
+/* SETTINGS CARD */
+
+.settings-card{
+    background:#fff;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    transition:.4s;
+    animation:fadeUp 0.8s ease;
+}
+
+.settings-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+
+.settings-card h4{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:#111;
+    margin-bottom:20px;
+    font-size:20px;
+}
+
+.settings-card h4 i{
+    color:#ff8800;
+}
+
+/* FORM */
+
+.settings-form{
+    display:grid;
+    gap:20px;
+}
+
+.input-group{
+    display:flex;
+    flex-direction:column;
+}
+
+.input-group label{
+    margin-bottom:8px;
+    font-size:14px;
+    font-weight:600;
+    color:#555;
+}
+
+.input-group input{
+    height:50px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    padding:0 15px;
+    outline:none;
+    transition:.3s;
+    font-size:15px;
+}
+
+.input-group input:focus{
+    border-color:#ff8800;
+    box-shadow:0 0 10px rgba(255,136,0,.2);
+}
+
+/* SAVE BUTTON */
+
+.save-btn{
+    width:200px;
+    height:50px;
+    border:none;
+    border-radius:10px;
+    background:#ff8800;
+    color:#fff;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.4s;
+}
+
+.save-btn:hover{
+    background:#111;
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+}
+
+/* TOGGLE ITEMS */
+
+.toggle-item,
+.setting-option{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px;
+    margin-bottom:12px;
+    background:#f8f8f8;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.toggle-item:hover,
+.setting-option:hover{
+    background:#fff3e6;
+    transform:translateX(5px);
+}
+
+.toggle-item span,
+.setting-option span{
+    color:#333;
+    font-weight:500;
+}
+
+/* CHECKBOX */
+
+.toggle-item input,
+.setting-option input{
+    width:20px;
+    height:20px;
+    accent-color:#ff8800;
+    cursor:pointer;
+}
+
+/* SECURITY */
+
+.security-box{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.security-item{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:15px;
+    background:#f8f8f8;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.security-item:hover{
+    background:#fff3e6;
+    transform:translateX(5px);
+}
+
+.security-item i{
+    color:#28a745;
+    font-size:18px;
+}
+
+.security-item span{
+    color:#333;
+    font-weight:500;
+}
+
+/* ====================================
+ANIMATIONS
+==================================== */
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+    }
+    to{
+        opacity:1;
+    }
+}
+
+@keyframes slideDown{
+    from{
+        opacity:0;
+        transform:translateY(-30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* ====================================
+TABLET
+==================================== */
+
+@media(max-width:992px){
+
+.settings-title h3{
+    font-size:24px;
+}
+
+.settings-card{
+    padding:20px;
+}
+
+}
+
+/* ====================================
+MOBILE
+==================================== */
+
+@media(max-width:768px){
+
+.settings-panel{
+    gap:20px;
+}
+
+.settings-title{
+    padding:20px;
+}
+
+.settings-title h3{
+    font-size:22px;
+}
+
+.settings-title p{
+    font-size:14px;
+}
+
+.settings-card{
+    padding:20px;
+}
+
+.settings-card h4{
+    font-size:18px;
+}
+
+.input-group input{
+    height:48px;
+    font-size:14px;
+}
+
+.save-btn{
+    width:100%;
+}
+
+.toggle-item,
+.setting-option{
+    padding:12px;
+}
+
+.security-item{
+    padding:12px;
+}
+
+}
+
+/* ====================================
+SMALL MOBILE
+==================================== */
+
+@media(max-width:480px){
+
+.settings-title{
+    padding:15px;
+}
+
+.settings-card{
+    padding:15px;
+}
+
+.settings-title h3{
+    font-size:20px;
+}
+
+.settings-card h4{
+    font-size:16px;
+}
+
+.input-group label{
+    font-size:13px;
+}
+
+.input-group input{
+    height:45px;
+    padding:0 12px;
+}
+
+.save-btn{
+    height:45px;
+    font-size:14px;
+}
+
+.toggle-item span,
+.setting-option span,
+.security-item span{
+    font-size:14px;
+}
+
+}

@@ -1,0 +1,998 @@
+/* ===========================
+   PAGE BANNER
+=========================== */
+
+.page-banner{
+    position:relative;
+    min-height:450px;
+    background:url("about bg.webp") center center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    overflow:hidden;
+    padding:120px 20px 60px;
+}
+
+.page-banner .banner-overlay{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.65);
+}
+
+.page-banner-content{
+    position:relative;
+    z-index:2;
+    max-width:800px;
+    width:100%;
+}
+
+.page-banner-content h1{
+    font-size:70px;
+    color:#fff;
+    margin-bottom:20px;
+    font-weight:700;
+    line-height:1.2;
+}
+
+.page-banner-content p{
+    color:#eee;
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.breadcrumb{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.breadcrumb a{
+    color:#ff8800;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.breadcrumb span{
+    color:#fff;
+}
+
+/* =====================
+TABLET
+===================== */
+
+@media(max-width:992px){
+
+    .page-banner{
+        min-height:400px;
+        padding:110px 20px 50px;
+    }
+
+    .page-banner-content h1{
+        font-size:50px;
+    }
+
+    .page-banner-content p{
+        font-size:16px;
+    }
+}
+
+/* =====================
+MOBILE
+===================== */
+
+@media(max-width:768px){
+
+    .page-banner{
+        min-height:380px;
+        padding:100px 15px 40px;
+    }
+
+    .page-banner-content{
+        max-width:100%;
+    }
+
+    .page-banner-content h1{
+        font-size:36px;
+        margin-bottom:15px;
+        line-height:1.3;
+    }
+
+    .page-banner-content p{
+        font-size:14px;
+        line-height:1.7;
+        margin-bottom:20px;
+    }
+
+    .breadcrumb{
+        gap:6px;
+        font-size:14px;
+    }
+}
+
+/* =====================
+SMALL MOBILE
+===================== */
+
+@media(max-width:480px){
+
+    .page-banner{
+        min-height:330px;
+        padding:90px 12px 30px;
+    }
+
+    .page-banner-content h1{
+        font-size:28px;
+        line-height:1.3;
+    }
+
+    .page-banner-content p{
+        font-size:13px;
+        line-height:1.6;
+    }
+
+    .breadcrumb{
+        font-size:12px;
+    }
+}
+/* =========================
+   COURSE BANNER SECTION
+========================= */
+
+.course-banner{
+    position: relative;
+    width: 100%;
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    background: linear-gradient(rgba(0,0,0,0.65),
+    rgba(0,0,0,0.65)),
+    url("courses-bg.webp");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.banner-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.25);
+}
+
+.course-banner-content{
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+    padding: 20px;
+    animation: bannerFade 1.2s ease;
+}
+
+.course-banner-content h1{
+    font-size: 60px;
+    color: #fff;
+    margin-bottom: 20px;
+    font-weight: 800;
+    line-height: 1.2;
+    animation: slideDown 1s ease;
+}
+
+.course-banner-content p{
+    color: #f2f2f2;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    animation: slideUp 1.2s ease;
+}
+
+/* Breadcrumb */
+
+.breadcrumb{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 25px;
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(8px);
+    border-radius: 50px;
+    animation: zoomIn 1.4s ease;
+}
+
+.breadcrumb a{
+    color: #ff8800;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.breadcrumb a:hover{
+    color: #fff;
+}
+
+.breadcrumb span{
+    color: #fff;
+    font-weight: 500;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes bannerFade{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+
+@keyframes slideDown{
+    from{
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp{
+    from{
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes zoomIn{
+    from{
+        opacity: 0;
+        transform: scale(.7);
+    }
+    to{
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* =========================
+   TABLET VIEW
+========================= */
+
+/* =========================
+   TABLET VIEW
+========================= */
+
+@media (max-width: 991px){
+
+    .course-banner{
+        min-height:420px;
+        padding:100px 20px 60px;
+        background-attachment:scroll;
+    }
+
+    .course-banner-content h1{
+        font-size:48px;
+    }
+
+    .course-banner-content p{
+        font-size:16px;
+    }
+}
+
+/* =========================
+   MOBILE VIEW
+========================= */
+
+@media (max-width: 768px){
+
+    .course-banner{
+        min-height:420px;
+        padding:110px 15px 50px;
+        background-position:center center;
+        background-attachment:scroll;
+    }
+
+    .course-banner-content{
+        width:100%;
+        max-width:100%;
+        padding:0;
+    }
+
+    .course-banner-content h1{
+        font-size:34px;
+        line-height:1.3;
+        margin-bottom:15px;
+    }
+
+    .course-banner-content p{
+        font-size:14px;
+        line-height:1.7;
+        margin-bottom:20px;
+    }
+
+    .breadcrumb{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        width:auto;
+        padding:10px 18px;
+        font-size:13px;
+        gap:6px;
+        border-radius:30px;
+    }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 480px){
+
+    .course-banner{
+        min-height:380px;
+        padding:100px 12px 40px;
+    }
+
+    .course-banner-content h1{
+        font-size:28px;
+        line-height:1.3;
+    }
+
+    .course-banner-content p{
+        font-size:13px;
+        line-height:1.6;
+        margin-bottom:18px;
+    }
+
+    .breadcrumb{
+        width:100%;
+        max-width:260px;
+        margin:auto;
+        padding:10px;
+        font-size:12px;
+    }
+}
+
+/* =========================
+   EXTRA SMALL DEVICES
+========================= */
+
+@media (max-width: 360px){
+
+    .course-banner{
+        min-height:350px;
+        padding:90px 10px 35px;
+    }
+
+    .course-banner-content h1{
+        font-size:24px;
+    }
+
+    .course-banner-content p{
+        font-size:12px;
+    }
+
+    .breadcrumb{
+        font-size:11px;
+        gap:4px;
+    }
+}
+
+/* =========================
+   BLOG BANNER SECTION
+========================= */
+
+/* =========================
+   BLOG BANNER SECTION
+========================= */
+
+.blog-banner{
+    position: relative;
+    width: 100%;
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    padding: 120px 20px 60px;
+    background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+    url("blog-bg.webp"); /* change image */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* overlay */
+.blog-banner-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.25);
+}
+
+/* content wrapper */
+.blog-banner-content{
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+    width: 100%;
+}
+
+/* heading */
+.blog-banner-content h1{
+    font-size: 60px;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+/* paragraph */
+.blog-banner-content p{
+    font-size: 18px;
+    color: #eaeaea;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* breadcrumb */
+.blog-banner .breadcrumb{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 25px;
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(8px);
+    border-radius: 50px;
+}
+
+.blog-banner .breadcrumb a{
+    color: #ff8800;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.blog-banner .breadcrumb a:hover{
+    color: #fff;
+}
+
+.blog-banner .breadcrumb span{
+    color: #fff;
+    font-weight: 500;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 991px){
+    .blog-banner{
+        min-height: 420px;
+        padding: 110px 20px 50px;
+    }
+
+    .blog-banner-content h1{
+        font-size: 45px;
+    }
+
+    .blog-banner-content p{
+        font-size: 16px;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px){
+    .blog-banner{
+        min-height: 380px;
+        padding: 100px 15px 40px;
+    }
+
+    .blog-banner-content h1{
+        font-size: 32px;
+    }
+
+    .blog-banner-content p{
+        font-size: 14px;
+    }
+
+    .blog-banner .breadcrumb{
+        padding: 10px 18px;
+        font-size: 13px;
+    }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 480px){
+    .blog-banner-content h1{
+        font-size: 26px;
+    }
+
+    .blog-banner-content p{
+        font-size: 13px;
+    }
+
+    .blog-banner .breadcrumb{
+        font-size: 12px;
+        padding: 10px;
+    }
+}
+/* =========================
+   CONTACT HEADING SECTION
+========================= */
+
+.contact-heading{
+    position: relative;
+    width: 100%;
+    min-height: 380px;
+    padding: 120px 20px 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+    url("contact-bg.webp"); /* change image */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    overflow: hidden;
+}
+
+/* CONTENT BOX */
+.contact-heading-content{
+    max-width: 850px;
+    width: 100%;
+    z-index: 2;
+    margin-bottom: 20px;
+}
+
+.contact-heading-content h2{
+    font-size: 54px;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.contact-heading-content p{
+    font-size: 18px;
+    color: #eaeaea;
+    line-height: 1.8;
+}
+
+/* BREADCRUMB */
+.contact-heading .breadcrumb{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 25px;
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(8px);
+    border-radius: 50px;
+}
+
+.contact-heading .breadcrumb a{
+    color: #ff8800;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.contact-heading .breadcrumb a:hover{
+    color: #fff;
+}
+
+.contact-heading .breadcrumb span{
+    color: #fff;
+}
+
+/* =========================
+   TABLET
+========================= */
+@media (max-width: 991px){
+    .contact-heading{
+        padding: 110px 20px 50px;
+        min-height: 350px;
+    }
+
+    .contact-heading-content h2{
+        font-size: 42px;
+    }
+
+    .contact-heading-content p{
+        font-size: 16px;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+@media (max-width: 768px){
+    .contact-heading{
+        padding: 100px 15px 40px;
+        min-height: 320px;
+    }
+
+    .contact-heading-content h2{
+        font-size: 32px;
+    }
+
+    .contact-heading-content p{
+        font-size: 14px;
+    }
+
+    .contact-heading .breadcrumb{
+        padding: 10px 18px;
+        font-size: 13px;
+    }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+@media (max-width: 480px){
+    .contact-heading-content h2{
+        font-size: 26px;
+    }
+
+    .contact-heading-content p{
+        font-size: 13px;
+    }
+
+    .contact-heading .breadcrumb{
+        font-size: 12px;
+        padding: 10px;
+    }
+}
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact-section{
+    padding: 80px 20px;
+    background: #f9f9f9;
+}
+
+.contact-container{
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: stretch;
+}
+
+/* ================= FORM ================= */
+
+.contact-form{
+    background: #fff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    animation: fadeUp 0.8s ease;
+}
+
+.contact-form h2{
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #111;
+}
+
+.contact-form form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+    border-color: #ff8800;
+    box-shadow: 0 0 10px rgba(255,136,0,0.25);
+    transform: translateY(-2px);
+}
+
+.contact-form button{
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: #ff8800;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.contact-form button:hover{
+    background: #e67300;
+    transform: translateY(-3px);
+}
+
+/* ================= CONTACT INFO ================= */
+
+.contact-info{
+    position: relative;
+    padding: 45px;
+    border-radius: 18px;
+    color: #fff;
+    overflow: hidden;
+
+    background: url("contact.webp") center/cover no-repeat;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+
+    /* smooth entrance */
+    animation: slideInRight 1s ease forwards;
+
+    /* 3D feel */
+    transform-style: preserve-3d;
+    perspective: 1000px;
+    transition: transform 0.4s ease;
+}
+
+/* 🔥 animated dark overlay (moving glow effect) */
+.contact-info::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+
+    background: linear-gradient(
+        120deg,
+        rgba(0,0,0,0.85),
+        rgba(0,0,0,0.6),
+        rgba(0,0,0,0.85)
+    );
+
+    background-size: 200% 200%;
+    animation: overlayMove 6s ease infinite;
+}
+
+/* floating soft light layer */
+.contact-info::after{
+    content: "";
+    position: absolute;
+    inset: -20%;
+    background: radial-gradient(circle at 30% 30%, rgba(255,136,0,0.15), transparent 60%);
+    z-index: 1;
+    animation: floatGlow 8s ease-in-out infinite;
+}
+
+/* title */
+.contact-info h2{
+    position: relative;
+    z-index: 2;
+    font-size: 30px;
+    margin-bottom: 28px;
+    letter-spacing: 1px;
+
+    animation: fadeUp 0.8s ease forwards;
+}
+
+/* rows */
+.contact-info p{
+    cursor: pointer;
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    padding: 14px 12px;
+    margin: 10px 0;
+
+    font-size: 16px;
+    color: #ddd;
+
+    border-radius: 10px;
+
+    /* glass spacing feel */
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.06);
+
+    opacity: 0;
+    transform: translateY(20px);
+
+    animation: itemFade 0.6s ease forwards;
+}
+
+/* stagger animation */
+.contact-info p:nth-child(2){ animation-delay: 0.2s; }
+.contact-info p:nth-child(3){ animation-delay: 0.35s; }
+.contact-info p:nth-child(4){ animation-delay: 0.5s; }
+.contact-info p:nth-child(5){ animation-delay: 0.65s; }
+
+/* icon */
+.contact-info i{
+    cursor: pointer;
+    color: #ff8800;
+    font-size: 18px;
+    min-width: 22px;
+
+    transition: 0.3s ease;
+    animation: iconPulse 2s infinite;
+}
+
+/* hover interaction */
+.contact-info p:hover{
+    transform: translateX(8px) scale(1.02);
+    background: rgba(255,255,255,0.07);
+    border-color: rgba(255,136,0,0.25);
+}
+
+.contact-info p:hover i{
+    transform: rotate(10deg) scale(1.3);
+}
+
+/* 🔥 3D hover tilt */
+.contact-info:hover{
+    transform: rotateY(6deg) rotateX(4deg) scale(1.01);
+}
+
+/* ===================== ANIMATIONS ===================== */
+
+@keyframes slideInRight{
+    from{
+        opacity: 0;
+        transform: translateX(80px);
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes overlayMove{
+    0%{ background-position: 0% 50%; }
+    50%{ background-position: 100% 50%; }
+    100%{ background-position: 0% 50%; }
+}
+
+@keyframes floatGlow{
+    0%,100%{ transform: translateY(0px); opacity: 0.6; }
+    50%{ transform: translateY(-15px); opacity: 0.9; }
+}
+
+@keyframes fadeUp{
+    from{ opacity: 0; transform: translateY(20px); }
+    to{ opacity: 1; transform: translateY(0); }
+}
+
+@keyframes itemFade{
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes iconPulse{
+    0%,100%{ transform: scale(1); }
+    50%{ transform: scale(1.15); }
+}
+/* ================= MAP ================= */
+
+.map-section{
+    padding: 80px 20px;
+    text-align: center;
+    background: #fff;
+}
+
+.map-section h2{
+    font-size: 32px;
+    margin-bottom: 25px;
+    color: #111;
+    animation: fadeDown 0.8s ease;
+}
+
+.map-section iframe{
+    width: 100%;
+    max-width: 1100px;
+    height: 400px;
+    border: 0;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    animation: zoomIn 1s ease;
+}
+
+/* ================= ANIMATIONS ================= */
+
+@keyframes fadeUp{
+    from{opacity:0; transform:translateY(40px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+@keyframes fadeDown{
+    from{opacity:0; transform:translateY(-30px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+@keyframes zoomIn{
+    from{opacity:0; transform:scale(0.95);}
+    to{opacity:1; transform:scale(1);}
+}
+
+@keyframes slideInRight{
+    from{opacity:0; transform:translateX(60px);}
+    to{opacity:1; transform:translateX(0);}
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 992px){
+    .contact-container{
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px){
+    .contact-section,
+    .map-section{
+        padding: 60px 15px;
+    }
+
+    .contact-form,
+    .contact-info{
+        padding: 30px;
+    }
+
+    .contact-form h2,
+    .contact-info h2{
+        font-size: 24px;
+    }
+
+    .map-section h2{
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 480px){
+    .contact-form,
+    .contact-info{
+        padding: 20px;
+    }
+
+    .contact-form input,
+    .contact-form textarea{
+        font-size: 14px;
+    }
+
+    .contact-form button{
+        font-size: 14px;
+    }
+
+    .contact-info p{
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet" href="admin.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+    <a href="admin.html" class="logo">
+        <img src="Stackly-logo-Blue.webp" alt="Logo">
+    </a>
+
+    <ul class="menu">
+
+        <li>
+            <a href="admin.html">
+                <i class="fa-solid fa-gauge"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="admin-courses.html">
+                <i class="fa-solid fa-book"></i>
+                Courses
+            </a>
+        </li>
+
+        <li>
+            <a href="student.html">
+                <i class="fa-solid fa-user"></i>
+                Students
+            </a>
+        </li>
+
+        <li>
+            <a href="report.html">
+                <i class="fa-solid fa-chart-line"></i>
+                Reports
+            </a>
+        </li>
+
+        <li>
+            <a href="settings.html">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html" class="logout">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+<!-- MAIN CONTENT -->
+<div class="main">
+
+    <!-- TOPBAR -->
+    <div class="topbar">
+
+        <h2>Students</h2>
+
+        <div class="user-info">
+            <i class="fa-solid fa-envelope"></i>
+            <span id="userEmail">admin@gmail.com</span>
+        </div>
+
+    </div>
+
+    <!-- OVERVIEW SECTION -->
+
+<div class="overview-wrapper">
+
+    <div class="overview-box">
+        <i class="fa-solid fa-graduation-cap"></i>
+        <h3>1,250</h3>
+        <p>Total Students</p>
+    </div>
+
+    <div class="overview-box">
+        <i class="fa-solid fa-book-open"></i>
+        <h3>85</h3>
+        <p>Available Courses</p>
+    </div>
+
+    <div class="overview-box">
+        <i class="fa-solid fa-chalkboard-user"></i>
+        <h3>35</h3>
+        <p>Instructors</p>
+    </div>
+
+    <div class="overview-box">
+        <i class="fa-solid fa-wallet"></i>
+        <h3>$12,500</h3>
+        <p>Monthly Revenue</p>
+    </div>
+
+</div>
+
+
+<!-- FEATURED COURSE SECTION -->
+
+<div class="featured-course-area">
+
+    <div class="featured-image">
+        <img src="programming.webp" alt="Course">
+    </div>
+
+    <div class="featured-content">
+
+        <span class="course-tag">
+            Featured Course
+        </span>
+
+        <h2>
+            Complete Full Stack Development
+        </h2>
+
+        <p>
+            Learn HTML, CSS, JavaScript, React,
+            Node.js and Database Development
+            with real-world projects.
+        </p>
+
+        <a href="#" class="explore-btn">
+            Explore Course
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- RECENT ACTIVITIES -->
+
+<div class="activity-section">
+
+    <h3>Recent Activities</h3>
+
+    <div class="activity-row">
+
+        <i class="fa-solid fa-user-plus"></i>
+
+        <div>
+            <h4>New Student Registered</h4>
+            <p>5 Minutes Ago</p>
+        </div>
+
+    </div>
+
+    <div class="activity-row">
+
+        <i class="fa-solid fa-book"></i>
+
+        <div>
+            <h4>New Course Published</h4>
+            <p>20 Minutes Ago</p>
+        </div>
+
+    </div>
+
+    <div class="activity-row">
+
+        <i class="fa-solid fa-award"></i>
+
+        <div>
+            <h4>Certificate Generated</h4>
+            <p>1 Hour Ago</p>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- LATEST ENROLLMENTS -->
+
+<div class="enrollment-panel">
+
+    <h3>Latest Enrollments</h3>
+
+    <table>
+
+        <tr>
+            <th>Name</th>
+            <th>Course</th>
+            <th>Status</th>
+        </tr>
+
+        <tr>
+            <td>John Smith</td>
+            <td>Web Development</td>
+            <td>Active</td>
+        </tr>
+
+        <tr>
+            <td>Emma Watson</td>
+            <td>UI/UX Design</td>
+            <td>Active</td>
+        </tr>
+
+        <tr>
+            <td>Michael Lee</td>
+            <td>Python Programming</td>
+            <td>Pending</td>
+        </tr>
+
+    </table>
+
+</div>
+
+</div>
+
+
+<script src="admin.js"></script>
+
+</body>
+</html>

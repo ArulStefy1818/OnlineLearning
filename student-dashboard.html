@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Dashboard</title>
+
+<link rel="stylesheet" href="students.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<div class="mobile-logo-bar">
+    <a href="student-dashboard.html" class="logo">
+        <img src="Stackly-logo-Blue.webp" alt="Logo">
+    </a>
+</div>
+
+<!-- MOBILE BOTTOM NAV -->
+<ul class="bottom-nav">
+    <li><a href="student-dashboard.html"><i class="fa-solid fa-house"></i></a></li>
+    <li><a href="mycourse.html"><i class="fa-solid fa-book-open"></i></a></li>
+    <li><a href="assignment.html"><i class="fa-solid fa-file-lines"></i></a></li>
+    <li><a href="certifications.html"><i class="fa-solid fa-award"></i></a></li>
+    <li><a href="progress.html"><i class="fa-solid fa-chart-line"></i></a></li>
+    <li><a href="index.html"><i class="fa-solid fa-right-from-bracket"></i></a></li>
+</ul>
+
+<div class="sidebar">
+
+    <a href="student-dashboard.html" class="logo">
+        <img src="Stackly-logo-Blue.webp" alt="Logo">
+    </a>
+
+    <ul class="menu">
+
+        <li>
+            <a href="student-dashboard.html">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="mycourse.html">
+                <i class="fa-solid fa-book-open"></i>
+                My Courses
+            </a>
+        </li>
+
+        <li>
+            <a href="assignment.html">
+                <i class="fa-solid fa-file-lines"></i>
+                Assignments
+            </a>
+        </li>
+
+        <li>
+            <a href="certifications.html">
+                <i class="fa-solid fa-award"></i>
+                Certificates
+            </a>
+        </li>
+
+        <li>
+            <a href="progress.html">
+                <i class="fa-solid fa-chart-line"></i>
+                Progress
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html" class="logout">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+
+<!-- MAIN CONTENT -->
+
+<div class="main">
+
+    <!-- TOPBAR -->
+
+    <div class="topbar">
+
+        <h2>Student Dashboard</h2>
+
+        <div class="user-info">
+            <i class="fa-solid fa-envelope"></i>
+            <span id="userEmail">student@gmail.com</span>
+        </div>
+
+    </div>
+
+    <!-- OVERVIEW CARDS -->
+
+    <div class="student-overview">
+
+        <div class="overview-card">
+            <i class="fa-solid fa-book-open"></i>
+            <h3>Enrolled Courses</h3>
+            <p>08</p>
+        </div>
+
+        <div class="overview-card">
+            <i class="fa-solid fa-file-lines"></i>
+            <h3>Assignments</h3>
+            <p>12</p>
+        </div>
+
+        <div class="overview-card">
+            <i class="fa-solid fa-award"></i>
+            <h3>Certificates</h3>
+            <p>05</p>
+        </div>
+
+        <div class="overview-card">
+            <i class="fa-solid fa-chart-line"></i>
+            <h3>Progress</h3>
+            <p>87%</p>
+        </div>
+
+    </div>
+
+    <!-- MY COURSES -->
+
+    <div class="student-section">
+
+        <div class="section-title">
+            <h3>My Courses</h3>
+        </div>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+                <img src="web.webp" alt="">
+                <h4>Web Development</h4>
+                <p>Progress: 90%</p>
+            </div>
+
+            <div class="course-card">
+                <img src="UI-UX.webp" alt="">
+                <h4>UI / UX Design</h4>
+                <p>Progress: 75%</p>
+            </div>
+
+            <div class="course-card">
+                <img src="digital-marketing.webp" alt="">
+                <h4>Digital Marketing</h4>
+                <p>Progress: 65%</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ASSIGNMENTS -->
+
+    <div class="student-section">
+
+        <div class="section-title">
+            <h3>Upcoming Assignments</h3>
+        </div>
+
+        <div class="assignment-list">
+
+            <div class="assignment-item">
+                <i class="fa-solid fa-file"></i>
+                <div>
+                    <h4>HTML Project</h4>
+                    <p>Due: 20 June 2026</p>
+                </div>
+            </div>
+
+            <div class="assignment-item">
+                <i class="fa-solid fa-file"></i>
+                <div>
+                    <h4>UI Design Case Study</h4>
+                    <p>Due: 25 June 2026</p>
+                </div>
+            </div>
+
+            <div class="assignment-item">
+                <i class="fa-solid fa-file"></i>
+                <div>
+                    <h4>Marketing Report</h4>
+                    <p>Due: 30 June 2026</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- PROGRESS -->
+
+    <div class="student-section">
+
+        <div class="section-title">
+            <h3>Learning Progress</h3>
+        </div>
+
+        <div class="progress-wrapper">
+
+            <div class="progress-item">
+                <span>Web Development</span>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width:90%"></div>
+                </div>
+            </div>
+
+            <div class="progress-item">
+                <span>UI / UX Design</span>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width:75%"></div>
+                </div>
+            </div>
+
+            <div class="progress-item">
+                <span>Digital Marketing</span>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width:65%"></div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- CERTIFICATES -->
+
+    <div class="student-section">
+
+        <div class="section-title">
+            <h3>Recent Certificates</h3>
+        </div>
+
+        <div class="certificate-grid">
+
+            <div class="certificate-card">
+                <i class="fa-solid fa-award"></i>
+                <h4>HTML Fundamentals</h4>
+            </div>
+
+            <div class="certificate-card">
+                <i class="fa-solid fa-award"></i>
+                <h4>CSS Mastery</h4>
+            </div>
+
+            <div class="certificate-card">
+                <i class="fa-solid fa-award"></i>
+                <h4>JavaScript Basics</h4>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- NOTIFICATIONS -->
+
+    <div class="student-section">
+
+        <div class="section-title">
+            <h3>Notifications</h3>
+        </div>
+
+        <div class="notification-box">
+
+            <div class="notification-item">
+                <i class="fa-solid fa-bell"></i>
+                <p>Your assignment has been graded.</p>
+            </div>
+
+            <div class="notification-item">
+                <i class="fa-solid fa-bell"></i>
+                <p>New course materials are available.</p>
+            </div>
+
+            <div class="notification-item">
+                <i class="fa-solid fa-bell"></i>
+                <p>Certificate successfully issued.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="students.js"></script>
+
+</body>
+</html>

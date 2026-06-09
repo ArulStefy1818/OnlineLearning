@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet" href="admin.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+    <a href="admin.html" class="logo">
+        <img src="Stackly-logo-Blue.webp" alt="Logo">
+    </a>
+
+    <ul class="menu">
+
+        <li>
+            <a href="admin.html">
+                <i class="fa-solid fa-gauge"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="admin-courses.html">
+                <i class="fa-solid fa-book"></i>
+                Courses
+            </a>
+        </li>
+
+        <li>
+            <a href="student.html">
+                <i class="fa-solid fa-user"></i>
+                Students
+            </a>
+        </li>
+
+        <li>
+            <a href="report.html">
+                <i class="fa-solid fa-chart-line"></i>
+                Reports
+            </a>
+        </li>
+
+        <li>
+            <a href="settings.html">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html" class="logout">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+<!-- MAIN CONTENT -->
+<div class="main">
+
+    <!-- TOPBAR -->
+    <div class="topbar">
+
+        <h2>Settings</h2>
+
+        <div class="user-info">
+            <i class="fa-solid fa-envelope"></i>
+            <span id="userEmail">admin@gmail.com</span>
+        </div>
+
+    </div>
+
+    <!-- SETTINGS HEADER -->
+
+<div class="settings-panel">
+
+    <div class="settings-title">
+        <h3>Account Settings</h3>
+        <p>Manage your account preferences and platform settings.</p>
+    </div>
+
+    <!-- PROFILE SETTINGS -->
+
+    <div class="settings-card">
+
+        <h4>
+            <i class="fa-solid fa-user"></i>
+            Profile Information
+        </h4>
+
+        <form class="settings-form">
+
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter Full Name">
+            </div>
+
+            <div class="input-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter Email">
+            </div>
+
+            <div class="input-group">
+                <label>Phone Number</label>
+                <input type="text" placeholder="Enter Phone Number">
+            </div>
+
+            <button type="submit" class="save-btn">
+                Save Changes
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- PASSWORD SETTINGS -->
+
+    <div class="settings-card">
+
+        <h4>
+            <i class="fa-solid fa-lock"></i>
+            Change Password
+        </h4>
+
+        <form class="settings-form">
+
+            <div class="input-group">
+                <label>Current Password</label>
+                <input type="password" placeholder="Enter Current Password">
+            </div>
+
+            <div class="input-group">
+                <label>New Password</label>
+                <input type="password" placeholder="Enter New Password">
+            </div>
+
+            <div class="input-group">
+                <label>Confirm Password</label>
+                <input type="password" placeholder="Enter Confirm Password">
+            </div>
+
+            <button type="submit" class="save-btn">
+                Update Password
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- NOTIFICATION SETTINGS -->
+
+    <div class="settings-card">
+
+        <h4>
+            <i class="fa-solid fa-bell"></i>
+            Notifications
+        </h4>
+
+        <div class="toggle-item">
+            <span>Email Notifications</span>
+            <input type="checkbox" checked>
+        </div>
+
+        <div class="toggle-item">
+            <span>Course Updates</span>
+            <input type="checkbox" checked>
+        </div>
+
+        <div class="toggle-item">
+            <span>Student Registrations</span>
+            <input type="checkbox">
+        </div>
+
+    </div>
+
+    <!-- PLATFORM SETTINGS -->
+
+    <div class="settings-card">
+
+        <h4>
+            <i class="fa-solid fa-sliders"></i>
+            Platform Settings
+        </h4>
+
+        <div class="setting-option">
+            <span>Dark Mode</span>
+            <input type="checkbox">
+        </div>
+
+        <div class="setting-option">
+            <span>Auto Backup</span>
+            <input type="checkbox" checked>
+        </div>
+
+        <div class="setting-option">
+            <span>Maintenance Mode</span>
+            <input type="checkbox">
+        </div>
+
+    </div>
+
+    <!-- SECURITY -->
+
+    <div class="settings-card">
+
+        <h4>
+            <i class="fa-solid fa-shield-halved"></i>
+            Security Status
+        </h4>
+
+        <div class="security-box">
+
+            <div class="security-item">
+                <i class="fa-solid fa-check"></i>
+                <span>Two Factor Authentication Enabled</span>
+            </div>
+
+            <div class="security-item">
+                <i class="fa-solid fa-check"></i>
+                <span>Strong Password Active</span>
+            </div>
+
+            <div class="security-item">
+                <i class="fa-solid fa-check"></i>
+                <span>Last Login Verified</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+
+<script src="admin.js"></script>
+
+</body>
+</html>

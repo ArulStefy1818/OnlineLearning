@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>404 Page</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#111827;
+color:#fff;
+overflow:hidden;
+}
+
+.error-container{
+text-align:center;
+animation:fadeIn 1s ease;
+padding:20px;
+}
+
+.error-container h1{
+font-size:120px;
+color:#ff8800;
+margin-bottom:10px;
+text-shadow:0 0 20px rgba(255,136,0,0.5);
+animation:float 3s ease-in-out infinite;
+}
+
+.error-container h2{
+font-size:32px;
+margin-bottom:15px;
+color:#ffffff;
+}
+
+.error-container p{
+font-size:18px;
+color:#d1d5db;
+margin-bottom:30px;
+line-height:1.6;
+}
+
+.buttons{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.buttons a,
+.buttons button{
+padding:14px 28px;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+text-decoration:none;
+transition:0.3s;
+font-weight:bold;
+}
+
+.home-btn{
+background:#ff8800;
+color:#fff;
+box-shadow:0 4px 15px rgba(255,136,0,0.4);
+}
+
+.home-btn:hover{
+background:#e67600;
+transform:translateY(-4px);
+}
+
+.back-btn{
+background:#1f2937;
+color:#fff;
+border:1px solid #ff8800;
+}
+
+.back-btn:hover{
+background:#374151;
+transform:translateY(-4px);
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@keyframes float{
+0%{
+transform:translateY(0);
+}
+50%{
+transform:translateY(-10px);
+}
+100%{
+transform:translateY(0);
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="error-container">
+
+<h1>404</h1>
+
+<h2>Oops! Page Not Found</h2>
+
+<p>
+The page you are looking for might have been removed
+or is temporarily unavailable.
+</p>
+
+<div class="buttons">
+
+<a href="index.html" class="home-btn">
+<i class="fa-solid fa-house"></i> Go Home
+</a>
+
+<button class="back-btn" onclick="history.back()">
+<i class="fa-solid fa-arrow-left"></i> Go Back
+</button>
+
+</div>
+
+</div>
+
+</body>
+</html>

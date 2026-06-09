@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Dashboard</title>
+
+<link rel="stylesheet" href="students.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<div class="mobile-logo-bar">
+    <a href="student-dashboard.html" class="logo">
+        <img src="Stackly-logo-Blue.webp" alt="Logo">
+    </a>
+</div>
+
+<!-- MOBILE BOTTOM NAV -->
+<ul class="bottom-nav">
+    <li><a href="student-dashboard.html"><i class="fa-solid fa-house"></i></a></li>
+    <li><a href="mycourse.html"><i class="fa-solid fa-book-open"></i></a></li>
+    <li><a href="assignment.html"><i class="fa-solid fa-file-lines"></i></a></li>
+    <li><a href="certifications.html"><i class="fa-solid fa-award"></i></a></li>
+    <li><a href="progress.html"><i class="fa-solid fa-chart-line"></i></a></li>
+    <li><a href="index.html"><i class="fa-solid fa-right-from-bracket"></i></a></li>
+</ul>
+
+<div class="sidebar">
+
+    <a href="student-dashboard.html" class="logo">
+        <img src="Stackly-logo-Blue.webp" alt="Logo">
+    </a>
+
+    <ul class="menu">
+
+        <li>
+            <a href="student-dashboard.html">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="mycourse.html">
+                <i class="fa-solid fa-book-open"></i>
+                My Courses
+            </a>
+        </li>
+
+        <li>
+            <a href="assignment.html">
+                <i class="fa-solid fa-file-lines"></i>
+                Assignments
+            </a>
+        </li>
+
+        <li>
+            <a href="certifications.html">
+                <i class="fa-solid fa-award"></i>
+                Certificates
+            </a>
+        </li>
+
+        <li>
+            <a href="progress.html">
+                <i class="fa-solid fa-chart-line"></i>
+                Progress
+            </a>
+        </li>
+
+        <li>
+            <a href="index.html" class="logout">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+
+<!-- MAIN CONTENT -->
+
+<div class="main">
+
+    <!-- TOPBAR -->
+
+    <div class="topbar">
+
+        <h2>Student Dashboard</h2>
+
+        <div class="user-info">
+            <i class="fa-solid fa-envelope"></i>
+            <span id="userEmail">student@gmail.com</span>
+        </div>
+
+    </div>
+
+    <!-- ================= PROGRESS PAGE ================= -->
+<div class="progress-page">
+
+    <!-- HEADER -->
+    <div class="progress-header">
+        <h3>Learning Progress</h3>
+        <p>Track your course completion status</p>
+    </div>
+
+    <!-- PROGRESS CARDS -->
+    <div class="progress-grid">
+
+        <!-- ITEM -->
+        <div class="progress-card">
+            <h4>Web Development</h4>
+
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 90%;"></div>
+            </div>
+
+            <span>90% Completed</span>
+        </div>
+
+        <!-- ITEM -->
+        <div class="progress-card">
+            <h4>UI / UX Design</h4>
+
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 75%;"></div>
+            </div>
+
+            <span>75% Completed</span>
+        </div>
+
+        <!-- ITEM -->
+        <div class="progress-card">
+            <h4>Digital Marketing</h4>
+
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 60%;"></div>
+            </div>
+
+            <span>60% Completed</span>
+        </div>
+
+        <!-- ITEM -->
+        <div class="progress-card">
+            <h4>JavaScript Basics</h4>
+
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 40%;"></div>
+            </div>
+
+            <span>40% Completed</span>
+        </div>
+
+    </div>
+
+</div>
+
+
+</div>
+
+<script src="students.js"></script>
+
+</body>
+</html>
